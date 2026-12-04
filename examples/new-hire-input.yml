@@ -1,0 +1,14 @@
+role: B2B sales representative
+market: configurable products
+probation_days: 90
+weekly_hours: 5
+materials:
+  - product catalog
+  - approved FAQ
+  - quotation template
+  - CRM or follow-up tracker
+policies:
+  first_response_sla: NEEDS_CONFIRMATION
+  quote_approval_limit: NEEDS_CONFIRMATION
+  warranty_scope: NEEDS_CONFIRMATION
+
